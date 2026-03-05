@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Underwater Tunnel Runner</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div id="score">0</div>
+
+<audio id="ambient" loop autoplay>
+    <source src="assets/sounds/ocean.mp3" type="audio/mpeg">
+</audio>
+
+<div id="mainMenu">
+    <div id="menuHeader">
+        <h1>Underwater Runner</h1>
+    </div>
+    
+    <div id="menuTabs">
+        <button class="menuTab active" onclick="showTab('startTab')">START GAME</button>
+        <button class="menuTab" onclick="showTab('characterTab')">SELECT CHARACTER</button>
+        <button class="menuTab" onclick="showTab('leaderboardTab')">LEADERBOARD</button>
+    </div>
+
+    <div id="startTab" class="menuContent active">
+        <h2>Ready to dive in?</h2>
+        <p>Select your character and start your underwater adventure!</p>
+        <button onclick="goToCharacterSelection()">Begin</button>
+    </div>
+
+    <div id="characterTab" class="menuContent">
+        <h2>Select Character</h2>
+        <div class="characterGrid">
+            <button class="characterBtn" onclick="selectCharacter(0)">
+                <strong>Diver</strong><br>Speed: 1.0 | Jump: 1.0<br>Free
+            </button>
+            <button class="characterBtn" onclick="selectCharacter(1)">
+                <strong>Explorer</strong><br>Speed: 1.2 | Jump: 1.0<br>50 Pearls
+            </button>
+            <button class="characterBtn" onclick="selectCharacter(2)">
+                <strong>Robot</strong><br>Speed: 1.0 | Jump: 1.3<br>100 Pearls
+            </button>
+            <button class="characterBtn" onclick="selectCharacter(3)">
+                <strong>Guardian</strong><br>Speed: 1.5 | Jump: 1.2<br>200 Pearls
+            </button>
+        </div>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="leaderboardTab" class="menuContent">
+        <h2>Leaderboard</h2>
+        <div id="leaderboardList">
+            <p>Loading scores...</p>
+        </div>
+    </div>
+</div>
+
+<div id="gameOver" style="display:none">
+<h1>Game Over</h1>
+<p id="finalScore">Score: 0</p>
+<button onclick="restartGame()">Restart</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+<script src="js/scene.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/player.js"></script>
+<script src="js/fish.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/obstacles.js"></script>
+<script src="js/pearls.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

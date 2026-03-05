@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100vh;
+}
+
+#game-ui {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #0099ff;
+    font-size: 20px;
+    z-index: 100;
+}
+
+#score {
+    margin-bottom: 10px;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    color: #0099ff;
+    text-align: center;
+    display: none;
+    z-index: 200;
+}
+
+#game-over h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+#game-over p {
+    margin: 10px 0;
+}
+
+#restart-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #0099ff;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#restart-btn:hover {
+    background: #00ccff;
+}
+
+/* Main Menu Styles */
+#mainMenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #001e2f 0%, #003d5c 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    color: #0099ff;
+    font-family: Arial, sans-serif;
+}
+
+#menuHeader {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#menuHeader h1 {
+    font-size: 48px;
+    color: #0099ff;
+    text-shadow: 0 0 20px rgba(0, 153, 255, 0.8);
+    margin-bottom: 10px;
+}
+
+#menuTabs {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #0099ff;
+    padding-bottom: 15px;
+}
+
+.menuTab {
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid #0099ff;
+    color: #0099ff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+    border-radius: 5px;
+}
+
+.menuTab:hover {
+    background: #0099ff;
+    color: black;
+}
+
+.menuTab.active {
+    background: #0099ff;
+    color: black;
+}
+
+.menuContent {
+    display: none;
+    text-align: center;
+    width: 80%;
+    max-width: 600px;
+}
+
+.menuContent.active {
+    display: block;
+}
+
+.menuContent h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #0099ff;
+}
+
+.menuContent p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #99ddff;
+}
+
+.characterGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.characterBtn {
+    padding: 15px;
+    background: rgba(0, 153, 255, 0.2);
+    border: 2px solid #0099ff;
+    color: #0099ff;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.characterBtn:hover {
+    background: rgba(0, 153, 255, 0.5);
+    transform: scale(1.05);
+}
+
+.menuContent button {
+    padding: 12px 30px;
+    background: #0099ff;
+    border: none;
+    color: black;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.menuContent button:hover {
+    background: #00ccff;
+    transform: scale(1.05);
+}
+
+#score {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #0099ff;
+    font-size: 24px;
+    z-index: 100;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(0, 153, 255, 0.8);
+}
+
+#gameOver {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 30, 47, 0.95);
+    border: 2px solid #0099ff;
+    padding: 40px;
+    border-radius: 10px;
+    color: #0099ff;
+    text-align: center;
+    z-index: 500;
+    min-width: 400px;
+}
+
+#gameOver h1 {
+    margin-bottom: 20px;
+    font-size: 48px;
+    color: #ff0000;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+}
+
+#gameOver p {
+    margin: 15px 0;
+    font-size: 24px;
+    color: #00ff00;
+}
+
+#gameOver button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #0099ff;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#gameOver button:hover {
+    background: #00ccff;
+}
